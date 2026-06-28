@@ -27,3 +27,7 @@ The script reads:
 
 And writes:
 - Task 5 Equality Table_Classified.xlsx
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
